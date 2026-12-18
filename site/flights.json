@@ -2015,10 +2015,44 @@
    "point_count": 48,
    "raw_point_count": 199,
    "ingest_batch_date": "2026-12-08"
+  },
+  "a5091e:2026-12-17T21:48:22Z": {
+   "flight_id": "a5091e:2026-12-17T21:48:22Z",
+   "icao24": "a5091e",
+   "callsign": "N4230B",
+   "icao_type": "BE35",
+   "emitter_category": "A1",
+   "registration": "N4230B",
+   "model": "BEECH 35 Bonanza",
+   "year": 1956,
+   "operator": "YONGE CHASE L",
+   "start_ts": "2026-12-17T21:48:22.650000Z",
+   "end_ts": "2026-12-17T22:15:26.510000Z",
+   "start_point": {
+    "type": "Point",
+    "coordinates": [
+     -82.352671,
+     29.09166,
+     850.0
+    ]
+   },
+   "end_point": {
+    "type": "Point",
+    "coordinates": [
+     -82.423527,
+     29.061678,
+     825.0
+    ]
+   },
+   "start_airport_name": "MARION COUNTY",
+   "end_airport_name": "MARION COUNTY",
+   "point_count": 71,
+   "raw_point_count": 282,
+   "ingest_batch_date": "2026-12-17"
   }
  },
  "registration": "N4230B",
  "archive_start": "2025-06-16T00:00:00Z",
  "window_start": "2025-06-16T00:00:00Z",
- "last_updated": "2026-12-17T17:45:04Z"
+ "last_updated": "2026-12-18T17:29:01Z"
 }
