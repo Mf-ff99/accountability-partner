@@ -2049,10 +2049,42 @@
    "point_count": 71,
    "raw_point_count": 282,
    "ingest_batch_date": "2026-12-17"
+  },
+  "a5091e:2026-12-18T20:44:55Z": {
+   "flight_id": "a5091e:2026-12-18T20:44:55Z",
+   "icao24": "a5091e",
+   "callsign": "N4230B",
+   "icao_type": "BE35",
+   "emitter_category": "A1",
+   "registration": "N4230B",
+   "model": "BEECH 35 Bonanza",
+   "year": 1956,
+   "operator": "YONGE CHASE L",
+   "start_ts": "2026-12-18T20:44:55.920000Z",
+   "end_ts": "2026-12-18T21:50:36.690000Z",
+   "start_point": {
+    "type": "Point",
+    "coordinates": [
+     -82.355576,
+     29.093307,
+     1000.0
+    ]
+   },
+   "end_point": {
+    "type": "Point",
+    "coordinates": [
+     -82.458942,
+     28.993469,
+     1650.0
+    ]
+   },
+   "point_count": 120,
+   "raw_point_count": 278,
+   "ingest_batch_date": "2026-12-18"
   }
  },
  "registration": "N4230B",
  "archive_start": "2025-06-16T00:00:00Z",
  "window_start": "2025-06-16T00:00:00Z",
- "last_updated": "2026-12-18T17:29:01Z"
+ "last_updated": "2026-12-19T16:39:32Z"
 }
